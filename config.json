@@ -1,7 +1,7 @@
 {
   "facebookAccount": {
-    "email": "",
-    "password": "",
+    "email": "inglessmael0@gmail.com",
+    "password": "Noellienoell@2019",
     "2FASecret": "",
     "i_user": "",
     "proxy": null,
@@ -12,7 +12,7 @@
   "antiInbox": false,
   "language": "en",
   "notesLanguage": "change language using ISO 639-1 code",
-  "nickNameBot": "~ᥫ᭡ 𝐎ᴍᴇɢ𝐀 💜",
+  "nickNameBot": "𝕴𝕲𝕽𝕴𝕾",
   "prefix": "-",
   "enableTypingIndicator": true,
   "notesTypingIndicator": "true = show 'is typing...' for the humanizer delay before replying | false = reply instantly, no typing shown",
@@ -37,7 +37,7 @@
     "ignoreCommand": []
   },
   "adminBot": [
-    "61596190204257",
+    "61554754024679",
     ""
   ],
   "reactUnsend": {
